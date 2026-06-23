@@ -8,7 +8,7 @@ It takes a `.pas` source file and produces a real, native executable.
 factor.pas → [Flex lexer] → [Bison parser] → AST → [LLVM IR] → llc → clang → native binary
 ```
 
-**Author:** Igor Simões — PUC, Compilers (Project 2)
+**Author:** Igor Simões — PUC, Compilers
 
 ---
 
@@ -98,12 +98,12 @@ make clean
 Building with `make` produces the `./minipascal` compiler. Running `make test`
 compiles and runs the four required test programs and checks their output:
 
-| Program        | Example invocation        | Output            |
-| -------------- | ------------------------- | ----------------- |
-| `factor.pas`   | `./tests/factor 84`       | `2 2 3 7`         |
-| `isprime.pas`  | `./tests/isprime 17`      | `true`            |
-| `fibonacci.pas`| `./tests/fibonacci 10`    | `55`              |
-| `pidigits.pas` | `./tests/pidigits 10`     | `3.141592653`     |
+| Program         | Example invocation     | Output        |
+| --------------- | ---------------------- | ------------- |
+| `factor.pas`    | `./tests/factor 84`    | `2 2 3 7`     |
+| `isprime.pas`   | `./tests/isprime 17`   | `true`        |
+| `fibonacci.pas` | `./tests/fibonacci 10` | `55`          |
+| `pidigits.pas`  | `./tests/pidigits 10`  | `3.141592653` |
 
 A successful `make test` run prints a per-case `PASS`/`FAIL` table ending with:
 
